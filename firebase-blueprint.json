@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "water_logs": {
+      "title": "Water Intake Log",
+      "description": "Daily water intake logs per user",
+      "properties": {
+        "uid": { "type": "string", "description": "User identifier" },
+        "amountMl": { "type": "number", "description": "Amount in milliliters" },
+        "type": { "type": "string", "description": "Beverage type" },
+        "dateStr": { "type": "string", "description": "Date in YYYY-MM-DD format" },
+        "timestamp": { "type": "string", "description": "ISO timestamp" },
+        "note": { "type": "string", "description": "Optional log notes" }
+      },
+      "required": ["uid", "amountMl", "dateStr", "timestamp"]
+    },
+    "user_settings": {
+      "title": "User Settings",
+      "description": "User daily goal and unit preferences",
+      "properties": {
+        "uid": { "type": "string", "description": "User identifier" },
+        "dailyGoalMl": { "type": "number", "description": "Daily target in ml" },
+        "unit": { "type": "string", "description": "Display unit: ml or oz" }
+      },
+      "required": ["uid", "dailyGoalMl"]
+    }
+  }
+}
